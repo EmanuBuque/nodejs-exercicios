@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #181817;
+    color: #eeeae5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.container {
+    background: #222220;
+    width: 90%;
+    max-width: 450px;
+    padding: 38px;
+    border: 1px solid #343330;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+h1 {
+    text-align: center;
+    color: #e9a15e;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #99958e;
+    font-size: 14px;
+    margin-bottom: 32px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+label {
+    font-size: 13px;
+    color: #c9c4bc;
+    margin-bottom: -9px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #3b3935;
+    border-radius: 9px;
+    background: #1b1b19;
+    color: #eeeae5;
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #77736d;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #b98250;
+    background: #20201e;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+button {
+    padding: 14px;
+    margin-top: 5px;
+    background: #bd8250;
+    color: #191816;
+    border: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background: #d09660;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.link-cardapio {
+    display: block;
+    text-align: center;
+    margin-top: 24px;
+    color: #c89567;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.link-cardapio:hover {
+    color: #e0aa79;
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 28px 22px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}

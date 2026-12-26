@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de lanches</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <h1>Cadastro de lanches </h1>
+
+        <form id="formLanche">
+
+            <label for="nome">Nome do lanche</label>
+            <input
+                type="text"
+                id="nome"
+                placeholder="Ex.: X-Burguer"
+                required
+            >
+
+            <label for="preco">Preço</label>
+            <input
+                type="number"
+                id="preco"
+                placeholder="Ex.: 49"
+                min="0"
+                step="0.01"
+                required
+            >
+
+            <label for="preco">Descrição</label>
+            <input
+                type="text"
+                id="descricao"
+                placeholder="Ex.: Pão, carne, queijo, alface e tomate"
+                required
+            >
+
+            <button type="submit">Cadastrar lanche</button>
+
+        </form>
+
+        <p id="mensagem"></p>
+        <a href="cardapio.html" class="link-cardapio">Ir ao cardápio</a>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

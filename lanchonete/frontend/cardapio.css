@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+}
+
+body.cardapio-page {
+    min-height: 100vh;
+    margin: 0;
+    padding: 48px 20px;
+    background:
+        radial-gradient(ellipse at 50% 0, rgba(189, 130, 80, 0.08), transparent 40%),
+        #181817;
+    color: #eeeae5;
+    font-family: Arial, sans-serif;
+}
+
+.cardapio-container {
+    width: min(100%, 1050px);
+    margin: 0 auto;
+}
+
+.cardapio-header {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.eyebrow {
+    margin: 0 0 12px;
+    color: #c89567;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+}
+
+.cardapio-header h1 {
+    margin: 0;
+    font-size: clamp(36px, 7vw, 54px);
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.intro {
+    margin: 14px 0 0;
+    color: #99958e;
+    font-size: 16px;
+}
+
+.cardapio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 20px;
+}
+
+.lanche-card {
+    position: relative;
+    overflow: hidden;
+    padding: 25px;
+    border: 1px solid #343330;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #252421, #201f1d);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    transition: transform 180ms ease, border-color 180ms ease;
+}
+
+.lanche-card::before {
+    position: absolute;
+    top: 0;
+    left: 25px;
+    width: 36px;
+    height: 2px;
+    background: #bd8250;
+    content: "";
+}
+
+.lanche-card:hover {
+    transform: translateY(-2px);
+    border-color: #66503d;
+}
+
+.lanche-nome {
+    margin: 4px 0 12px;
+    color: #eeeae5;
+    font-size: 21px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.lanche-preco {
+    margin: 0 0 14px;
+    color: #d09660;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.lanche-descricao {
+    margin: 0;
+    color: #aaa59e;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 32px;
+    color: #c89567;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 180ms ease;
+}
+
+.back-link:hover {
+    color: #e0aa79;
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    body.cardapio-page {
+        padding: 36px 18px;
+    }
+
+    .cardapio-header {
+        margin-bottom: 30px;
+    }
+
+    .lanche-card {
+        padding: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .lanche-card,
+    .back-link {
+        transition: none;
+    }
+
+    .lanche-card:hover {
+        transform: none;
+    }
+}
